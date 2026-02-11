@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Brendle Hotel | Historic Boutique Hotel in Robstown, Texas — Birthplace of Texas Hold'em</title>
+    <meta name="description" content="Stay at the Brendle Hotel in Robstown, Texas — the town officially recognized by the Texas Legislature as the birthplace of Texas Hold'em poker. A restored historic boutique hotel.">
+    <meta name="keywords" content="Brendle Hotel, Robstown Texas, Texas Hold'em birthplace, historic hotel, boutique hotel, Corpus Christi area hotel, poker history">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="The Brendle Hotel — Birthplace of Texas Hold'em">
+    <meta property="og:description" content="Historic boutique hotel in Robstown, Texas. The town where Texas Hold'em poker was born.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://brendlehotel.com">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --gold: #C9A96E;
+            --gold-light: #E8D5A8;
+            --dark: #1A1A1A;
+            --darker: #0D0D0D;
+            --cream: #F5F0E8;
+            --green-felt: #35654D;
+            --red-accent: #8B2500;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: var(--darker);
+            color: var(--cream);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* ===== NAVIGATION ===== */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(13, 13, 13, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(201, 169, 110, 0.2);
+        }
+
+        .nav-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--gold);
+            text-decoration: none;
+            letter-spacing: 0.05em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 400;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            opacity: 0.8;
+            transition: all 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+            opacity: 1;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+            background: 
+                radial-gradient(ellipse at 50% 50%, rgba(201, 169, 110, 0.08) 0%, transparent 70%),
+                linear-gradient(180deg, var(--darker) 0%, var(--dark) 100%);
+        }
+
+        .hero::before {
+            content: '♠ ♥ ♦ ♣';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 15rem;
+            opacity: 0.03;
+            letter-spacing: 2rem;
+            white-space: nowrap;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            font-size: 0.75rem;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            font-weight: 500;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 8vw, 7rem);
+            font-weight: 900;
+            line-height: 1.05;
+            margin-bottom: 1.5rem;
+            color: var(--cream);
+        }
+
+        .hero h1 em {
+            color: var(--gold);
+            font-style: italic;
+        }
+
+        .hero-sub {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 600px;
+            margin-bottom: 3rem;
+            opacity: 0.8;
+            line-height: 1.8;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: var(--darker);
+        }
+
+        .btn-primary:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(201, 169, 110, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--cream);
+            border: 1px solid rgba(245, 240, 232, 0.3);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+        }
+
+        /* ===== SECTIONS ===== */
+        section {
+            padding: 6rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-label {
+            font-size: 0.75rem;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 700;
+            margin-bottom: 2rem;
+            line-height: 1.2;
+        }
+
+        /* ===== HISTORY ===== */
+        .history {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .history-text p {
+            font-size: 1.05rem;
+            font-weight: 300;
+            line-height: 1.9;
+            opacity: 0.85;
+            margin-bottom: 1.5rem;
+        }
+
+        .history-visual {
+            position: relative;
+            padding: 3rem;
+            border: 1px solid rgba(201, 169, 110, 0.2);
+            background: linear-gradient(135deg, rgba(53, 101, 77, 0.15), rgba(13, 13, 13, 0.8));
+        }
+
+        .history-visual .poker-cards {
+            font-size: 5rem;
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .quote {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--gold-light);
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        .quote-source {
+            font-family: 'Inter', sans-serif;
+            font-style: normal;
+            font-size: 0.8rem;
+            display: block;
+            margin-top: 1rem;
+            color: var(--gold);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* ===== TIMELINE ===== */
+        .timeline {
+            position: relative;
+            padding-left: 3rem;
+            border-left: 2px solid rgba(201, 169, 110, 0.3);
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-bottom: 3rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -3.56rem;
+            top: 0.5rem;
+            width: 12px;
+            height: 12px;
+            background: var(--gold);
+            border-radius: 50%;
+        }
+
+        .timeline-year {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-text {
+            font-weight: 300;
+            opacity: 0.85;
+            line-height: 1.8;
+        }
+
+        /* ===== FEATURES ===== */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            padding: 2.5rem;
+            border: 1px solid rgba(201, 169, 110, 0.15);
+            background: rgba(26, 26, 26, 0.5);
+            transition: all 0.3s;
+        }
+
+        .feature-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card p {
+            font-weight: 300;
+            opacity: 0.75;
+            line-height: 1.7;
+        }
+
+        /* ===== LOCATION ===== */
+        .location-section {
+            text-align: center;
+        }
+
+        .location-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .location-card {
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .location-card .icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .location-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .location-card p {
+            font-weight: 300;
+            opacity: 0.7;
+            font-size: 0.95rem;
+        }
+
+        /* ===== CONTACT / CTA ===== */
+        .final-cta {
+            text-align: center;
+            padding: 8rem 2rem;
+            background: 
+                radial-gradient(ellipse at 50% 100%, rgba(201, 169, 110, 0.1) 0%, transparent 60%),
+                var(--darker);
+        }
+
+        .final-cta h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 1.5rem;
+        }
+
+        .final-cta p {
+            font-weight: 300;
+            font-size: 1.1rem;
+            opacity: 0.8;
+            max-width: 500px;
+            margin: 0 auto 3rem;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            padding: 3rem 2rem;
+            text-align: center;
+            border-top: 1px solid rgba(201, 169, 110, 0.15);
+        }
+
+        footer p {
+            font-size: 0.85rem;
+            opacity: 0.5;
+            font-weight: 300;
+        }
+
+        .footer-brand {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* ===== DIVIDER ===== */
+        .divider {
+            text-align: center;
+            padding: 2rem 0;
+            font-size: 1.5rem;
+            opacity: 0.3;
+            letter-spacing: 1rem;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .history {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .hero::before {
+                font-size: 6rem;
+                letter-spacing: 1rem;
+            }
+
+            section {
+                padding: 4rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="nav-brand">The Brendle</a>
+        <ul class="nav-links">
+            <li><a href="#history">History</a></li>
+            <li><a href="#stay">Your Stay</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="hero-badge">Robstown, Texas — Est. Early 1900s</div>
+        <h1>The Brendle<br><em>Hotel</em></h1>
+        <p class="hero-sub">
+            A restored historic hotel in the town officially recognized by the 
+            Texas Legislature as the birthplace of Texas Hold'em poker.
+        </p>
+        <div class="cta-group">
+            <a href="#contact" class="btn btn-primary">Book Your Stay</a>
+            <a href="#history" class="btn btn-outline">Explore the History</a>
+        </div>
+    </header>
+
+    <div class="divider">♠ ♥ ♦ ♣</div>
+
+    <!-- History Section -->
+    <section id="history">
+        <div class="history">
+            <div class="history-text">
+                <span class="section-label">The Legend</span>
+                <h2 class="section-title">Where It All Began</h2>
+                <p>
+                    In the early 1900s, in a small South Texas town called Robstown, 
+                    a group of men gathered around tables and invented what would become 
+                    the world's most popular card game: Texas Hold'em poker.
+                </p>
+                <p>
+                    The game spread from these humble beginnings to Las Vegas in 1963, 
+                    and eventually to every corner of the globe. Today, Texas Hold'em 
+                    is played by over 100 million people worldwide.
+                </p>
+                <p>
+                    The <strong>Texas State Legislature</strong> officially recognizes 
+                    Robstown as the birthplace of Texas Hold'em — and the Brendle Hotel 
+                    stands as a testament to that rich heritage.
+                </p>
+            </div>
+            <div class="history-visual">
+                <div class="poker-cards">🂡 🂱</div>
+                <p class="quote">
+                    "The Texas Legislature officially recognizes Robstown, Texas, 
+                    as the game's birthplace."
+                    <span class="quote-source">— Texas State Legislature</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider">♠ ♥ ♦ ♣</div>
+
+    <!-- Timeline -->
+    <section>
+        <span class="section-label">Through the Years</span>
+        <h2 class="section-title">A Timeline of History</h2>
+        <div class="timeline" style="margin-top: 3rem;">
+            <div class="timeline-item">
+                <div class="timeline-year">Early 1900s</div>
+                <p class="timeline-text">
+                    Texas Hold'em poker is born in Robstown, Texas. Local players develop 
+                    the game that will eventually conquer the world.
+                </p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1907</div>
+                <p class="timeline-text">
+                    Robstown is officially founded. The small South Texas community 
+                    grows around agriculture and a vibrant local culture.
+                </p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1963</div>
+                <p class="timeline-text">
+                    Texas Hold'em arrives in Las Vegas when Corky McCorquodale introduces 
+                    the game at the California Club. It quickly spreads to the Golden Nugget, 
+                    Stardust, and Dunes.
+                </p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1970</div>
+                <p class="timeline-text">
+                    The first World Series of Poker features Texas Hold'em, launching 
+                    the game into the mainstream.
+                </p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">Today</div>
+                <p class="timeline-text">
+                    The Brendle Hotel has been lovingly restored as a boutique destination, 
+                    honoring Robstown's legendary poker heritage while offering modern 
+                    comfort in a historic setting.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider">♠ ♥ ♦ ♣</div>
+
+    <!-- Features -->
+    <section id="stay">
+        <span class="section-label">Your Stay</span>
+        <h2 class="section-title">More Than a Hotel</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🏨</div>
+                <h3>Historic Boutique Rooms</h3>
+                <p>
+                    Thoughtfully restored rooms that blend historic character 
+                    with modern amenities. Each stay connects you to a piece 
+                    of American gaming history.
+                </p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🃏</div>
+                <h3>Poker Heritage</h3>
+                <p>
+                    Walk the halls where the spirit of Texas Hold'em was born. 
+                    Learn about the game's origins and the colorful characters 
+                    who shaped poker history.
+                </p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌅</div>
+                <h3>South Texas Experience</h3>
+                <p>
+                    Located in the heart of the Coastal Bend region, minutes from 
+                    Corpus Christi. Enjoy warm weather, Gulf Coast culture, and 
+                    authentic Tex-Mex cuisine year-round.
+                </p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎉</div>
+                <h3>Events & Gatherings</h3>
+                <p>
+                    Host your poker nights, private events, or corporate retreats 
+                    in a setting with genuine history. Nothing beats playing cards 
+                    where the game was invented.
+                </p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⛪</div>
+                <h3>Community Hub</h3>
+                <p>
+                    The Brendle is more than a hotel — it's a cornerstone of 
+                    Robstown's revitalization, supporting local community 
+                    development and outreach.
+                </p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📸</div>
+                <h3>A Story to Tell</h3>
+                <p>
+                    Your stay comes with the best conversation starter imaginable: 
+                    "I stayed at the hotel in the town where Texas Hold'em was invented."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider">♠ ♥ ♦ ♣</div>
+
+    <!-- Location -->
+    <section id="location" class="location-section">
+        <span class="section-label">Find Us</span>
+        <h2 class="section-title">Robstown, Texas</h2>
+        <p style="max-width: 600px; margin: 0 auto; font-weight: 300; opacity: 0.8; line-height: 1.8;">
+            Located in Nueces County, just west of Corpus Christi on the 
+            South Texas coast. Easy access from I-37 and US-77.
+        </p>
+        <div class="location-details">
+            <div class="location-card">
+                <div class="icon">📍</div>
+                <h3>Address</h3>
+                <p>Robstown, TX 78380</p>
+            </div>
+            <div class="location-card">
+                <div class="icon">✈️</div>
+                <h3>Nearest Airport</h3>
+                <p>Corpus Christi International (CRP)<br>~25 minutes</p>
+            </div>
+            <div class="location-card">
+                <div class="icon">🚗</div>
+                <h3>From San Antonio</h3>
+                <p>~2.5 hours via I-37 South</p>
+            </div>
+            <div class="location-card">
+                <div class="icon">🌊</div>
+                <h3>Gulf Coast</h3>
+                <p>30 minutes to Corpus Christi Bay<br>45 minutes to Padre Island</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <div class="final-cta" id="contact">
+        <span class="section-label">Ready?</span>
+        <h2>Deal Yourself In</h2>
+        <p>
+            Book your stay at the hotel in the birthplace of the world's 
+            most popular card game.
+        </p>
+        <div class="cta-group">
+            <a href="mailto:info@brendlehotel.com" class="btn btn-primary">Contact Us</a>
+            <a href="tel:+13613000000" class="btn btn-outline">Call to Book</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p class="footer-brand">The Brendle Hotel</p>
+        <p>Robstown, Texas — Birthplace of Texas Hold'em</p>
+        <p style="margin-top: 1rem;">© 2026 Brendle Hotel. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
